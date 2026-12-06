@@ -1,3 +1,7 @@
+# December 2026
+
+- [changed] **Gamend 1.1.1580 at least** (`@gamend_min`, from 1.1.1545), with every dependency at the version core locks: argon2_elixir 5 and bcrypt_elixir 4, which core now asks for, Phoenix 1.8.17, LiveView 1.2.15, Ecto 3.15, Swoosh 1.31, MDEx 0.15.
+
 # November 2026
 
 - [changed] **`app.css` is only this site's look.** Core's stylesheet (Tailwind, core's sources and classes, heroicons, the base styles of its pages) is one `@import "../vendor/gamend/gamend.css"`, through pointers the `gamend_assets` compiler writes on every compile (`assets/vendor/gamend/`, ignored by git); daisyUI loads through them too. The copied blocks, the old vendor wrappers' use and the unused card-toggle rules are gone. Needs a Gamend with `assets/css/gamend.css`. The stylesheet had lost `text-muted`, `card-hover` and `max-w-narrow`; core's now brings them.
