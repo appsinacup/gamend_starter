@@ -32,7 +32,7 @@ defmodule GamendHost.MixProject do
     [
       mod: {GamendHost.Application, []},
       extra_applications:
-        [:logger, :runtime_tools, :swoosh, :sentry] ++
+        [:logger, :runtime_tools, :swoosh] ++
           if(Mix.env() == :prod, do: [:os_mon], else: [])
     ]
   end
@@ -46,7 +46,7 @@ defmodule GamendHost.MixProject do
   # Only what this app adds on top of the engine — versions for everything else
   # come from gamend_web/gamend_core, whether they resolve as a sibling path
   # checkout or as Hex releases. A dep earns a line here only if the engine
-  # does not declare it (sentry, castore, mix_audit), declares it `only: :dev`/
+  # does not declare it (mix_audit), declares it `only: :dev`/
   # `only: :test` (Mix does not propagate those to a parent), or it is not on
   # Hex (heroicons).
   defp deps do
@@ -54,11 +54,8 @@ defmodule GamendHost.MixProject do
       shared_dep(:gamend_core, "apps/gamend_core"),
       shared_dep(:gamend_web, "apps/gamend_web"),
       {:phoenix_live_reload, "~> 1.7", only: :dev},
-      {:castore, "~> 1.0"},
-      {:sentry, "~> 14.1"},
       {:credo, ">= 1.7.19", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
-      {:ex_doc, "~> 0.40", only: :dev, runtime: false},
       {:mix_audit, "~> 2.1", only: [:dev, :test], runtime: false},
       {:heroicons,
        github: "tailwindlabs/heroicons",

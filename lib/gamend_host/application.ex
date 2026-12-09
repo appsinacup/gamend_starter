@@ -46,7 +46,6 @@ defmodule GamendHost.Application do
       jwt_info(),
       oauth_info(),
       clustering_info(),
-      sentry_info(),
       plugins_info(),
       channels_info(),
       endpoint_info()
@@ -158,19 +157,6 @@ defmodule GamendHost.Application do
       else
         "Clustering: node #{node}"
       end
-    end
-  end
-
-  # A DSN alone reports nothing: errors reach Sentry through its logger handler,
-  # which neither this host nor gamend installs. `Sentry.get_dsn/0` also sees a
-  # DSN given only as SENTRY_DSN, which the `:sentry` app env does not.
-  defp sentry_info do
-    handler? = Enum.any?(:logger.get_handler_config(), &(&1.module == Sentry.LoggerHandler))
-
-    cond do
-      Sentry.get_dsn() in [nil, ""] -> "Sentry: disabled (no DSN)"
-      handler? -> "Sentry: enabled"
-      true -> "Sentry: DSN set, but no Sentry.LoggerHandler installed; nothing is reported"
     end
   end
 

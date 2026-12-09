@@ -1,5 +1,6 @@
 # December 2026
 
+- [removed] **Sentry, and the unused `castore` and `ex_doc`.** Nothing installed `Sentry.LoggerHandler`, so the client never reported an error; the boot log's `Sentry:` line, `SENTRY_DSN` and the `:sentry` test config go with it. `castore` still comes in through the engine, and nothing here builds docs.
 - [changed] **Gamend 1.1.1580 at least** (`@gamend_min`, from 1.1.1545), with every dependency at the version core locks: argon2_elixir 5 and bcrypt_elixir 4, which core now asks for, Phoenix 1.8.17, LiveView 1.2.15, Ecto 3.15, Swoosh 1.31, MDEx 0.15.
 
 # November 2026
