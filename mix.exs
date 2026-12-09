@@ -55,7 +55,7 @@ defmodule GamendHost.MixProject do
       shared_dep(:gamend_web, "apps/gamend_web"),
       {:phoenix_live_reload, "~> 1.7", only: :dev},
       {:castore, "~> 1.0"},
-      {:sentry, "~> 13.5"},
+      {:sentry, "~> 14.1"},
       {:credo, ">= 1.7.19", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
       {:ex_doc, "~> 0.40", only: :dev, runtime: false},
