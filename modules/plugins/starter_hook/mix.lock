@@ -1,5 +1,5 @@
 %{
-  "gamend_plugin_tools": {:hex, :gamend_plugin_tools, "1.1.1637", "1bf35c290def186ef638a48a6c671b170c050c9bb71f3ddce3dd2593e84e50f7", [:mix], [], "hexpm", "557b3cfc1794352aabb0141b9dd90441cfbbdd54e0f074574e20f4d9bb6d89a8"},
-  "gamend_sdk": {:hex, :gamend_sdk, "1.1.1637", "d3d6ddfbe17942d5bdc88c97616caf1ba6f6fa4a3505f009bc28bab6086fe6c3", [:mix], [], "hexpm", "a2c25693a50be8c3aa9c234706938d9abc8725add094ada29ea9eacbff99b05c"},
+  "gamend_plugin_tools": {:hex, :gamend_plugin_tools, "1.1.1641", "d464fa4f0252d3ce4e9b6eaf8d3e1a51213c32d7cc125449cfc3fd390443ee69", [:mix], [], "hexpm", "7f0e9bd31758a6ac6dc81d5b52096221473d536a71e77d377a5a3e2aae973b23"},
+  "gamend_sdk": {:hex, :gamend_sdk, "1.1.1641", "69cbf91ac9999eb12bbcfc7d8518364ce6977b7d6f75b73df862a8147cd6ddfb", [:mix], [], "hexpm", "dec928a30bf9d6b1cd7f4564cf947c8963154da93395732e1748bc951bbe00c6"},
   "protobuf": {:hex, :protobuf, "0.17.1", "5c058a4abbdf3c094bbdab142022b22950dd25214fcfdc624ae9bf0c60f9346f", [:mix], [{:jason, "~> 1.2", [hex: :jason, repo: "hexpm", optional: true]}], "hexpm", "76770ecda0ef057e540932f15b5a143ba8877875e88727f53429a7dc4dbf8b6c"},
 }

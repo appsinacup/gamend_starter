@@ -1,7 +1,7 @@
 # December 2026
 
 - [removed] Sentry and unused dependencies.
-- [changed] Gamend 1.1.1637 at least.
+- [changed] Gamend 1.1.1641 at least.
 - [security] Dependencies with known vulnerabilities updated, among them Phoenix, LiveView, Mint, Oban Web, Postgrex and Apple sign-in.
 
 # November 2026
