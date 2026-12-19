@@ -1,4 +1,4 @@
 %{
-  "gamend_plugin_tools": {:hex, :gamend_plugin_tools, "1.1.1594", "69abdb6200ac29524be8b452fc0ead423930311b63bc7894485ccc3089cef196", [:mix], [], "hexpm", "d3a496370377079cba172021dd286ba4193fee37090461bb2a6e1252ae7e57ee"},
-  "gamend_sdk": {:hex, :gamend_sdk, "1.1.1594", "b39831a04798b5606b038ea1da838067f14a29cffe0d054289132e072502287e", [:mix], [], "hexpm", "3e9eab5b5970050843db5ca57fd5bf3d23f9df69ccb8be0bdc3473fe160c4662"},
+  "gamend_plugin_tools": {:hex, :gamend_plugin_tools, "1.1.1637", "1bf35c290def186ef638a48a6c671b170c050c9bb71f3ddce3dd2593e84e50f7", [:mix], [], "hexpm", "557b3cfc1794352aabb0141b9dd90441cfbbdd54e0f074574e20f4d9bb6d89a8"},
+  "gamend_sdk": {:hex, :gamend_sdk, "1.1.1637", "d3d6ddfbe17942d5bdc88c97616caf1ba6f6fa4a3505f009bc28bab6086fe6c3", [:mix], [], "hexpm", "a2c25693a50be8c3aa9c234706938d9abc8725add094ada29ea9eacbff99b05c"},
 }
